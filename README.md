@@ -25,8 +25,8 @@
 ```python
 class Igor:
     nome       = "Igor Kuchenbecker"
-    cargo      = "Analista de Dados"
-    areas      = ["Desenvolvimento", "Dados"]
+    cargo      = "Analista de Materiais"
+    areas      = ["Desenvolvimento", "Dados", "Melhoria Contínua]
 
     foco       = "automações em Python que acabam com tarefas manuais e repetitivas"
     aprendendo = ["Machine Learning"]
