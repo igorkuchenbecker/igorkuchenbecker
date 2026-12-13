@@ -114,7 +114,7 @@ class Igor:
 
 <!-- ═══════════════ RODAPÉ ═══════════════ -->
 <p align="center">
-  <sub><code>Igor Kuchenbecker · Desenvolvimento & Dados</code></sub>
+  <sub><code>Igor Kuchenbecker · Desenvolvimento, Dados & Melhoria Contínua</code></sub>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:3B0764,45:2E1065,100:0D0D0D" />
