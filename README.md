@@ -1,8 +1,6 @@
-# Igor Kuchenbecker
+Full Stack Developer. Python mainly but i can vibe code another languages! 🤓
 
-Analista de materiais. Trabalho com dados, melhoria contínua e automação em Python.
-
-## Projetos
+## Projects
 
 <table>
   <tr>
@@ -27,4 +25,4 @@ Analista de materiais. Trabalho com dados, melhoria contínua e automação em P
   </tr>
 </table>
 
-[LinkedIn](https://www.linkedin.com/in/igorkuchenbecker) · [Todos os repositórios](https://github.com/igorkuchenbecker?tab=repositories)
+https://www.linkedin.com/in/igorkuchenbecker · https://github.com/igorkuchenbecker?tab=repositories
