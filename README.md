@@ -1,4 +1,4 @@
-Full Stack Developer. Python mainly but i can vibe code another languages! 🤓
+supernoob123
 
 ## Projects
 
